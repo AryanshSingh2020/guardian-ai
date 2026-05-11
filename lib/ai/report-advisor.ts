@@ -68,7 +68,7 @@ export async function chatAboutReport({
   history: ChatMessage[];
   userMessage: string;
 }) {
-  const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+  const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash-lite" });
 
   const filePart = await urlToGenerativePart(fileUrl, mimeType);
 
